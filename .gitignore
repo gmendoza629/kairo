@@ -1,0 +1,7 @@
+Secrets.swift
+token.txt
+session.txt
+__pycache__/
+*.log
+build/
+xcuserdata/
